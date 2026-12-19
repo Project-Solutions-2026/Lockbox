@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Lockbox</title>
+  <link rel="stylesheet" href="_hub/hub.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="icon.svg" alt="" width="40" height="40">
+    <div>
+      <h1>Lockbox</h1>
+      <p class="hub-muted">Lock a file with a password. Nothing leaves your computer.</p>
+    </div>
+  </header>
+
+  <div class="tabs" role="tablist">
+    <button id="tab-lock" class="tab on" role="tab">Lock a file</button>
+    <button id="tab-unlock" class="tab" role="tab">Unlock a file</button>
+  </div>
+
+  <section id="lock" class="hub-card">
+    <div class="row">
+      <button id="lock-pick">Choose a file</button>
+      <span id="lock-file" class="hub-muted">No file chosen</span>
+    </div>
+    <label for="lock-pw">Password</label>
+    <input id="lock-pw" type="password" autocomplete="new-password" placeholder="At least 8 characters">
+    <label for="lock-pw2">Type it again</label>
+    <input id="lock-pw2" type="password" autocomplete="new-password">
+    <p id="strength" class="hub-muted small"></p>
+    <p class="note">There's no way to get the file back without the password, so keep it somewhere safe.</p>
+    <button id="lock-go" class="hub-primary" disabled>Lock and save</button>
+    <p id="lock-status" class="status"></p>
+  </section>
+
+  <section id="unlock" class="hub-card hidden">
+    <div class="row">
+      <button id="unlock-pick">Choose a .lockbox file</button>
+      <span id="unlock-file" class="hub-muted">No file chosen</span>
+    </div>
+    <label for="unlock-pw">Password</label>
+    <input id="unlock-pw" type="password" autocomplete="current-password">
+    <button id="unlock-go" class="hub-primary" disabled>Unlock and save</button>
+    <p id="unlock-status" class="status"></p>
+  </section>
+
+  <p class="hub-muted small foot">Files are locked with AES-256-GCM, using a key made from your password with PBKDF2-SHA256 (600,000 rounds). Up to 50 MB per file.</p>
+
+  <script src="_hub/hub.js"></script>
+  <script src="lockbox.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+body { padding: 22px; max-width: 640px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+header { display: flex; gap: 14px; align-items: center; }
+header h1 { margin: 0; font-size: 22px; }
+header p { margin: 2px 0 0; }
+.tabs { display: flex; gap: 6px; }
+.tab { flex: 1; }
+.tab.on { border-color: var(--hub-yellow); color: var(--hub-yellow); }
+section { display: flex; flex-direction: column; gap: 8px; }
+.hidden { display: none; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.row span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100%; }
+label { font-size: 13px; color: var(--hub-muted); margin-top: 4px; }
+.small { font-size: 12.5px; margin: 0; }
+.note { font-size: 13px; margin: 4px 0; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--hub-line); background: var(--hub-panel2); }
+.status { min-height: 1.3em; margin: 2px 0 0; font-size: 14px; }
+.status.ok { color: var(--hub-mint); }
+.status.bad { color: var(--hub-red); }
+.weak { color: var(--hub-red); }
+.fair { color: var(--hub-yellow); }
+.good { color: var(--hub-mint); }
+.foot { margin-top: 4px; }

@@ -1,0 +1,9 @@
+{
+  "name": "Lockbox",
+  "description": "Lock any file with a password before you store or send it. Only someone with the password can open it again.",
+  "version": "1.0.0",
+  "author": "Project Solutions",
+  "entry": "index.html",
+  "icon": "icon.svg",
+  "permissions": ["files"]
+}
