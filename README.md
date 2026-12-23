@@ -4,6 +4,16 @@ Lock any file with a password before you store it or send it. Only someone with 
 
 ![Lockbox in Solutions Hub](screenshot.png)
 
+## Videos
+
+How to use it (1 min 5 s):
+
+https://github.com/user-attachments/assets/34e9ceec-9a95-408e-b624-c10d5ae64d4f
+
+Promo (32 s):
+
+https://github.com/user-attachments/assets/ac872a92-e3f9-4d6e-9fd6-569f2d6b2946
+
 ## Install it
 
 You need Solutions Hub 0.3 or newer. In the hub, go to Home, Community app, Add from GitHub, and paste:
